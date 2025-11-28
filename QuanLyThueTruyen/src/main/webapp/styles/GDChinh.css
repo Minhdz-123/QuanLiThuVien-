@@ -1,0 +1,121 @@
+/* ===== GENERAL (Màu nền sáng) ===== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f7f6; /* Nền trắng xám nhạt */
+    color: #333; /* Chữ màu tối */
+}
+
+/* ===== NAVBAR (Màu xanh dương chủ đạo) ===== */
+.navbar {
+    background-color: #007bff; /* Xanh dương đậm */
+    border-bottom: 4px solid #0056b3; /* Đường viền xanh đậm hơn */
+    padding: 15px 40px; /* Giảm padding */
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.user-info {
+    font-size: 1em;
+    color: #ffffff;
+    line-height: 1.4;
+}
+
+.user-info .role {
+    font-size: 0.9em;
+    opacity: 0.9;
+    color: #cce0ff;
+}
+
+.header {
+    text-align: center;
+    flex: 1;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 1.6em; /* Giảm kích thước */
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.header h2 {
+    margin: 3px 0 0;
+    font-size: 1em; /* Giảm kích thước */
+    color: #e6f2ff;
+}
+
+.logout a {
+    color: #ffe082; /* Màu vàng nhạt nổi bật trên nền xanh */
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1em;
+    padding: 8px 15px;
+    border: 1px solid #ffe082;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.logout a:hover {
+    text-decoration: none;
+    background-color: #0056b3;
+    color: #ffffff;
+}
+
+/* ===== NAV CARDS (Nền trắng/sáng) ===== */
+.nav-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px; /* Giảm khoảng cách */
+    padding: 50px 20px; /* Giảm padding */
+}
+
+.nav-item {
+    width: 300px; /* Giảm chiều rộng */
+    padding: 25px; /* Giảm padding */
+    border-radius: 10px;
+    background-color: #ffffff; /* Nền trắng */
+    border: 1px solid #e0e0e0; /* Đường viền xám nhạt */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Shadow nhẹ hơn */
+
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.nav-item:hover {
+    transform: translateY(-4px); /* Hiệu ứng nhẹ hơn */
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    border-color: #3498db; /* Viền xanh khi hover */
+}
+
+.nav-item h2 {
+    margin: 0 0 10px;
+    color: #007bff; /* Tiêu đề màu xanh dương */
+    font-size: 1.3em;
+}
+
+.nav-item p {
+    margin: 0 0 15px;
+    color: #666; /* Chữ xám đậm */
+    font-size: 0.95em;
+}
+
+.nav-item a {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: #3498db; /* Nút màu xanh dương */
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.25s;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.nav-item a:hover {
+    background-color: #2980b9;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+}

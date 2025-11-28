@@ -1,0 +1,74 @@
+/* Nguồn: styles/register.css (Đã sửa theo style của login.css) */
+
+html{
+    font-size: 22px; /* Đồng bộ font-size base (22px) */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+}
+
+.register-container {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 36px; /* Giống login: bo tròn lớn hơn */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 400px;
+}
+
+.register-container h1 {
+    text-align: center;
+    margin-bottom: 3rem; /* Đồng bộ margin lớn hơn */
+}
+
+/* Quy tắc cho Label để tạo khoảng cách */
+.register-container label {
+    display: block;
+    margin-bottom: 8px; /* Khoảng cách giữa label và input */
+}
+
+.register-container input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 3px; /* Đồng bộ margin-bottom nhỏ hơn */
+    border: 2px solid #ddd; /* Đồng bộ border dày hơn */
+    border-radius: 8px; /* Đồng bộ bo tròn input */
+    box-sizing: border-box;
+    font-size: 18px; /* Đồng bộ font size */
+}
+
+.register-container button {
+    width: 100%;
+    padding: 6px;
+    background-color: #007bff; /* Thay đổi thành màu xanh dương của login */
+    color: white;
+    border: 6px solid; /* Đồng bộ border dày hơn */
+    border-radius: 20px; /* Đồng bộ bo tròn button */
+    cursor: pointer;
+    font-size: 18px; /* Đồng bộ font size */
+    margin-top: 15px; /* Thêm margin trên để cách form message */
+}
+
+.register-container .error {
+    color: red;
+    text-align: center;
+    margin-bottom: 16px; /* Đồng bộ margin-bottom */
+}
+
+/* Định dạng cho Form Message (span.form-message) */
+.register-container .form-message {
+    display: block; /* Quan trọng cho span */
+    color: red;
+    margin-bottom: 20px; /* Đồng bộ margin-bottom */
+    font-size: 17px;
+}
+
+.register-container .login-link {
+    text-align: center;
+    margin-top: 16px; /* Đồng bộ margin-top */
+}
