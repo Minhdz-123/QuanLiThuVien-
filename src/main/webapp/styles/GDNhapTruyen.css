@@ -1,0 +1,303 @@
+:root {
+    --main-bg: #f4f7f6;        /* Nền chính (Trắng xám nhạt) */
+    --card-bg: #ffffff;        /* Nền thẻ/form/bảng (Trắng tinh) */
+    --text-color: #333;        /* Màu chữ chính (Đen xám) */
+    --border-color: #e0e0e0;   /* Màu viền (Xám nhạt) */
+    --accent-color: #28a745;   /* Màu nhấn (Xanh Lá cây tươi) */
+    --primary-color: #007bff;  /* Màu chính (Xanh Dương) */
+    --error-color: #dc3545;    /* Màu lỗi (Đỏ) */
+    --hover-bg: #f0f8ff;       /* Nền hover (Xanh rất nhạt) */
+    --success-color: #28a745;  /* Màu thành công (Xanh Lá) */
+    --link-color: #007bff;     /* Màu link (Xanh Dương) */
+    --input-bg: #f8f9fa;       /* Nền input (Xám trắng) */
+}
+
+/* ===== GENERAL ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--main-bg);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* ... (Giữ nguyên :root và GENERAL) ... */
+
+/* ===== NAVBAR (Xanh Dương) ===== */
+.navbar {
+    background-color: var(--primary-color);
+    border-bottom: 2px solid var(--accent-color);
+    /* Sửa padding để thêm không gian hai bên */
+    padding: 15px 40px;
+
+    display: flex;
+    align-items: center;
+    /* Đảm bảo không gian giữa các thành phần */
+    justify-content: space-between;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    /* Quan trọng: Đặt chiều rộng navbar là 100% nếu bạn muốn nó fixed/toàn màn hình */
+    width: 100%;
+    box-sizing: border-box; /* Đảm bảo padding không cộng vào width 100% */
+}
+
+/* USER INFO */
+.user-info {
+    font-size: 1.1em; /* Điều chỉnh kích thước */
+    color: #ffffff;
+    font-weight: 600;
+    /* QUAN TRỌNG: Thiết lập chiều rộng cơ sở và cho phép co lại */
+    flex-basis: 250px;
+    flex-shrink: 1;
+    text-align: left;
+    line-height: 1.4;
+    white-space: nowrap; /* Ngăn không cho chữ xuống dòng nếu nội dung không quá dài */
+}
+
+.user-info span { /* Role */
+    color: #cce0ff;
+    font-weight: 400;
+    font-size: 0.9em;
+}
+
+/* HEADER (Tiêu đề chính) */
+.header {
+    text-align: center;
+    color: black;
+    flex: 1;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.header h2 {
+    margin: 0;
+    color: white;
+    font-size: 1.6em; /* Điều chỉnh kích thước */
+    text-transform: uppercase;
+    text-overflow: ellipsis; /* Nếu quá dài, hiển thị dấu ... */
+}
+
+/* LOGOUT */
+.logout {
+    /* QUAN TRỌNG: Thiết lập chiều rộng cơ sở và cho phép co lại */
+    flex-basis: 200px;
+    flex-shrink: 1;
+    text-align: right;
+}
+
+.logout button {
+    background: none;
+    border: 2px solid var(--error-color);
+    color: #ffffff;
+    background-color: var(--error-color);
+    padding: 8px 15px;
+    font-weight: 700;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s, opacity 0.3s;
+}
+
+.logout button:hover {
+    background-color: #c82333;
+    border-color: #c82333;
+}
+/* ... (Giữ nguyên các khối CSS còn lại) ... */
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 300;
+    font-size: 2.2em;
+}
+
+h3 {
+    color: var(--text-color);
+    border-left: 4px solid var(--accent-color);
+    padding-left: 10px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* ===== FORMS AND CARDS ===== */
+.form-section {
+    background-color: var(--card-bg);
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    border: 1px solid var(--border-color);
+}
+
+.form-section label {
+    font-weight: 600;
+    color: #555; /* Xám đậm */
+    display: block;
+    margin-top: 10px;
+}
+
+.form-section input[type="text"],
+.form-section input[type="number"],
+.form-section select {
+    width: 300px;
+    padding: 10px;
+    margin: 5px 0 15px 0;
+    background-color: var(--input-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    color: var(--text-color);
+    transition: border-color 0.3s, box-shadow 0.3s;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+#chiTietTable input[type="text"],
+#chiTietTable input[type="number"] {
+    width: 100%;
+}
+
+.form-section input[type="text"]:focus,
+.form-section input[type="number"]:focus,
+.form-section select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    outline: none;
+}
+
+.form-section input[type="checkbox"] {
+    transform: scale(1.1);
+    margin: 15px 8px 15px 0;
+    vertical-align: middle;
+}
+
+.btn, .form-section button[type="button"] {
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn:hover, .form-section button[type="button"]:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+}
+
+#chiTietTable button[type="button"] {
+    background-color: var(--error-color);
+    color: white;
+    padding: 5px 10px;
+    font-size: 0.9em;
+}
+
+#chiTietTable button[type="button"]:hover {
+    background-color: #c0392b;
+}
+
+.message-success {
+    color: var(--success-color);
+    font-weight: bold;
+    text-align: center;
+    padding: 10px 0;
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    border-radius: 4px;
+}
+
+.message-error {
+    color: var(--error-color);
+    font-weight: bold;
+    text-align: center;
+    padding: 10px 0;
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    border-radius: 4px;
+}
+
+/* ===== TABLE STYLING ===== */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: var(--card-bg);
+    color: var(--text-color);
+    margin-top: 15px;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    border: none;
+    padding: 12px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+th {
+    background-color: var(--primary-color); /* Header Xanh Dương */
+    color: #ffffff;
+    font-weight: 600;
+    border-bottom: 2px solid var(--accent-color);
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+
+td {
+    border-bottom: 1px solid var(--border-color);
+    background-color: var(--card-bg);
+    transition: background-color 0.3s;
+}
+
+tr:nth-child(even) td {
+    background-color: #f8f9fa; /* Hàng chẵn màu xám trắng */
+}
+
+tr:hover td {
+    background-color: var(--hover-bg);
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+#chiTietTable span {
+    display: block;
+    padding: 5px 0;
+}
+
+#chiTietTable td:nth-child(5) {
+    text-align: right;
+    font-weight: 600;
+    color: var(--accent-color); /* Tô màu xanh lá cây cho thành tiền */
+}
+
+a {
+    color: var(--link-color);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+#displayTongTien {
+    color: var(--error-color); /* Tô màu Đỏ cho tổng tiền */
+    font-size: 1.5em;
+    margin-left: 10px;
+    font-weight: bold;
+}
